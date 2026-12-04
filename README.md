@@ -470,7 +470,7 @@ h1 {
 
 ![alt text](home.png)
 ![alt text](menu.png)
-![alt text](Admin.png)
+![alt text](admin.png)
 ![alt text](contact.png)
 
 ## RESULT:
