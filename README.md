@@ -358,8 +358,8 @@ admin.html
         </div>
         <div class="person">
             <img src="Thakur.jpeg">
-            <h2>Assistant Manager</h2>
-            <p>Head Chief</p>
+            <h2>Mrunal Thakur</h2>
+            <p>Assistant Manager</p>
         </div>
         <div class="person">
             <img src="Yash.jpeg">
@@ -470,8 +470,7 @@ h1 {
 
 ![alt text](home.png)
 ![alt text](menu.png)
-![alt text](admin.png)
-
+![alt text](Admin.png)
 ![alt text](contact.png)
 
 ## RESULT:
