@@ -35,443 +35,430 @@ Home.html
 
 <html>
 <head>
-    <title>KMS Hakkim</title>
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="home.css">
 </head>
-<style> 
-    body
-    {
-        background-image: url("background.jpg");
-        background-size: 100% 400px;
-        background-repeat: no-repeat;
-        background-size: cover;
-    }  
-.navbar {
-    background-color: beige;
-    text-align: right;
-    padding: 15px;
-}
-.navbar a {
-    color: brown;
-    margin: 15px;
-}
-</style>
 <body>
-       <div class="navbar">
+    <header>
+    <div class="nav">
         <a href="Home.html">HOME</a>
         <a href="menu.html">MENU</a>
-        <a href="admin.html">ABOUT US</a>
+        <a href="admin.html">ADMIN</a>
         <a href="contact.html">CONTACT</a>
     </div>
-    <div class="heading">   
+    </header>
+
     <h1>KMS HAKKIM</h1>
-    <h2>Welcome to Our Restaurant</h2>
-    <p>Best Taste & Traditional Flavors </p>
+    <h2>Welcome to KMS HAKKIM RESTAURANT</h2>
+    <p class="quote"><b>Where Every Bite Tells a Story.</b></p>
+    <p>A Place Where Taste Meets Tradition.</p>
+
+    <div class="pics">
+        <img src="tining.jpg">
+        <img src="rest inter.jpg">
     </div>
-    <div class="gallery">
-        <div class="interior">
-            <img src="tining.jpg">
-        </div>
-        <div class="interior">
-            <img src="rest inter.jpg">
-        </div>
-    </div>  
-    <div class="footer">
-        &copy; JOHN RYAN A - 26008446
-    </div>
+
+    <div class="footer">&copy; JOHN RYAN A 26008446 </div>
 </body>
-<style>
-    .heading
-    {
-        text-align: left;
-        padding:20px;
-        margin:auto;
-        width:auto;
-        
-    }
-    h1
-    {
-        text-align: left;
-        color: rgb(12, 229, 207);;
-        font-size: 40px;
-        font-family: Georgia, serif ;
-    }
-    h2
-    {
-        text-align: left;
-        color: peachpuff;
-        font-size: 30px;
-        font-family: 'Trebuchet MS', serif ;
-    }
-    .heading p {
-        text-align: center;
-        color: rgb(208, 8, 8);
-        }
-</style>
-<style>
-    .gallery
-    {
-        text-align: center;
-    }
-    .interior{
-        background-color: rgb(255, 251, 0);
-        width: 300px;
-        padding: 15px;
-        margin: 20px;
-        display: inline-block;
-    }
-    .interior img{
-        width: 300px;
-        height: 200px;
-    }
-</style>
-<style>
-    body
-    {
-        margin: 0;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-    }
-        .footer
-    {
-        text-align: center;
-        background-color: rgb(220, 18, 18);
-        color: black;
-        padding: 10px;
-        font-size: 14px;
-        margin-top: auto;
-        width: 100%;
-        box-sizing: border-box;
-    }
-</style>
 </html>
+
+home.css
+
+body 
+{
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover;  
+    color: rgb(0, 251, 255); 
+}
+.nav
+{
+    background-color: rgb(192, 226, 255);
+    border: 5px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.nav a 
+{ 
+    color: rgb(139, 0, 32); 
+    margin: 0 20px; 
+}
+.footer 
+{ 
+    background-color: rgb(191, 80, 255); 
+    color: black; 
+    width: 100%; 
+    text-align: center; 
+    padding: 3px; 
+    position: fixed; 
+    bottom: 0; 
+}
+h1 
+{ 
+    color: rgb(239, 4, 4); 
+    font-size: 80px; 
+    margin: 80px  20px; 
+}
+h2 
+{ 
+    font-weight: normal; 
+    font-size: 35px; 
+    margin:25px; 
+}
+p 
+{ 
+    text-align: center; 
+    font-size: 18px; 
+}
+.pics 
+{ 
+    text-align: center; 
+}
+.pics img 
+{ 
+    width: 400px; 
+    height: 200px; 
+    margin: 20px; 
+}
+
 
 menu.html
 
+
 <html>
 <head>
-    <title>KMS Hakkim-Menu</title>
+  <title>Menu</title>
+  <link rel="stylesheet" href="menu.css">
 </head>
-<style> 
-    body
-    {
-        background-image: url("background.jpg");
-        background-size: 100% 400px;
-        background-repeat: no-repeat;
-        background-size: cover;
-    }
-body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-
-}
-.navbar {
-    background-color: beige;
-    text-align: right;
-    padding: 15px;
-}
-.navbar a {
-    color: brown;
-    margin: 15px;
-}
-h1 {
-    color: rgb(0, 200, 255);
-    font-size: 45px;
-}
-.menu {
-    text-align: center;
-}
-.food {
-    background-color: beige;
-    width: 200px;
-    height: 350px;
-    padding: 10px;
-    margin: 10px;
-    display: inline-block;
-    text-align: center;
-    box-sizing: border-box;
-    vertical-align: top;
-   
-}
-.food img {
-    width: 180px;
-    height: 200px;
-}
-.food h2 {
-    color: brown;
-}
-    {
-        margin: 0;
-        min-height: 100vh;
-        display:flex;
-        flex-direction:column;
-    }
-  .footer
-    {
-        text-align: center;
-        background-color: grey;
-        color: black;
-        padding: 10px;
-        font-size: 14px;
-        margin-top: auto;
-        width: 100%;
-        box-sizing: border-box;
-    }
-</style>
 <body>
-    <div class="navbar">
-        <a href="Home.html">HOME</a>
-        <a href="menu.html">MENU</a>
-        <a href="admin.html">ABOUT US</a>
-        <a href="contact.html">CONTACT</a>
+  <div class="nav">
+    <a href="Home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="admin.html">ADMIN</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+  <h1>MENU</h1>
+
+  <div class="menu-items">
+    <div class="card">
+        <img src="Fish fry.jpg">
+        <h2>Fish Fry</h2>
+        <p>Rs.220</p>
     </div>
-    <h1>OUR MENU</h1>
-    <div class="menu">
-        <div class="food">
-            <img src="Egg.jpg">
-            <h2>Egg Biriyani</h2>
-            <p>Rs. 180</p>
-        </div>
-        <div class="food">
-            <img src="nandu fry.jpg">
-            <h2>Nandu Curry</h2>
-            <p>Rs. 40</p>
-        </div>
-        <div class="food">
-            <img src="mushroom dum biryani.jpg">
-            <h2>Mushroom Biriyani</h2>
-            <p>Rs. 250</p>
-        </div>
-        <div class="food">
-            <img src="Spicy Noodle.jpg">
-            <h2>Spicy Noodle</h2>
-            <p>Rs. 50</p>
-        </div>
-        <div class="food">
-            <img src="Gobi 65.jpg">
-            <h2>Gobi 65</h2>
-            <p>Rs. 30</p>
-        </div>
-        <div class="food">
-            <img src="Fish fry.jpg">
-            <h2>Fish Fry</h2>
-            <p>Rs. 160</p>
-        </div>
+    <div class="card">
+        <img src="Gobi 65.jpg">
+        <h2>Gobi 65</h2>
+        <p>Rs.160</p>
     </div>
-    <div class="footer">
-        &copy;JOHN RYAN A - 26008446
+    <div class="card">
+        <img src="nandu fry.jpg">
+        <h2>Nandu Gravy</h2>
+        <p>Rs.170</p>
     </div>
+    <div class="card">
+        <img src="prawns Curry.jpg">
+        <h2>Prawn Curry</h2>
+        <p>Rs. 120</p>
+    </div>
+    <div class="card">
+        <img src="Egg.jpg">
+        <h2>Egg Biriyani</h2>
+        <p>Rs.170</p>
+    </div>
+  </div>
+
+  <div class="footer">&copy; JOHN RYAN A 26008446</div>
 </body>
 </html>
+
+menu.css
+
+body 
+{
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover;  
+    color: rgb(0, 30, 255);
+} 
+.nav 
+{  
+    background-color: rgb(192, 226, 255);
+    border: 5px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.nav a 
+{ 
+    color: rgb(139, 0, 109); 
+    margin: 0 20px; 
+}
+.footer 
+{ 
+    background-color: rgb(255, 80, 121); 
+    color: black; 
+    width: 100%; 
+    text-align: center; 
+    padding: 3px; 
+    position: fixed; 
+    bottom: 0; 
+}
+h1 
+{ 
+    color: rgb(10, 205, 212); 
+    font-size: 80px; 
+    margin: 80px 20px; 
+}
+h2 
+{ 
+    font-weight: normal; 
+    font-size: 35px; 
+    margin:25px;
+}
+p 
+{ 
+    text-align: center; 
+    font-size: 18px;
+}
+.menu-items
+{
+    display: flex;;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 100px;
+}
+.card img
+{
+    width: 150px; 
+    height: 170px; 
+    margin: 10px;
+    border-radius: 10px;   
+}
+.card
+{
+    background: rgb(43, 226, 43);
+    text-align: center;
+    font-size: 18px;
+    border-radius: 10px;
+    padding: 20px;
+    width: 150px;
+    border: 3px rgb(17, 187, 230);
+}
 
 admin.html
 
 <html>
 <head>
-    <title>KMS Hakkim - Administration</title>
-    <style>
-    body
-    {
-        background-image: url("background.jpg");
-        background-size: 100% 400px;
-        background-repeat: no-repeat;
-        background-size: cover;
-    }
-        .navbar {
-            background-color: rgb(104, 9, 236);
-            text-align: right;
-            padding: 15px;
-        }
-        .navbar a {
-            color: rgb(6, 228, 172);
-            margin: 15px;
-        }
-        h1 {
-            color: lightblue;
-            font-size: 55px;
-            margin-left: 25px;
-        }
-        .team {
-            text-align: center;
-        }
-        .person {
-            background-color: rgb(251, 247, 9);
-            width: 250px;
-            height: 360px;
-            padding: 15px;
-            margin: 10px;
-            display: inline-block;
-            text-align: center;
-            border: 2px solid rgb(10, 234, 234);
-            box-sizing: border-box;
-            vertical-align: top;
-        }
-        .person img {
-            width: 200px;
-            height: 200px;
-            border-radius: 0;
-        }
-        .person h2 {
-            color: brown;
-        }
-        .person p {
-            color: black;
-        }
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-        }
-        .footer{
-            text-align: center;
-            background-color: rgb(7, 181, 239);
-            color: black;
-            padding: 10px;
-            font-size: 14px;
-            margin-top: auto;
-            width: 100%;
-            box-sizing: border-box;
-        }
-    </style>
+  <title>Admin</title>
+  <link rel="stylesheet" href="admin.css">
 </head>
 <body>
-    <div class="navbar">
-        <a href="Home.html">HOME</a>
-        <a href="menu.html">MENU</a>
-        <a href="admin.html">ABOUT US</a>
-        <a href="contact.html">CONTACT</a>
-    </div>
-    <h1>ADMINISTRATION TEAM</h1>
-    <div class="team">
-        <div class="person">
-            <img src="profile.jpg">
-            <h2>NO-1 JOHN RYAN A</h2>
-            <p>owner</p>
-        </div>
-        <div class="person">
-            <img src="CM.jpeg">
-            <h2>CM Vijay</h2>
-            <p>Chief Executive Officer</p>
-        </div>
-        <div class="person">
-            <img src="Thakur.jpeg">
-            <h2>Mrunal Thakur</h2>
-            <p>Assistant Manager</p>
-        </div>
-        <div class="person">
-            <img src="Yash.jpeg">
-            <h2>Rocking Star:Yash</h2>
-            <p>Operations Manager</p>
-        </div>
-        <div class="person">
-            <img src="Sai.jpeg">
-            <h2>Sai Pallavi</h2>
-            <p>Managing Director</p>
-        </div>
-    </div>
-    <div class="footer">
-        &copy; JOHN RYAN A - 26008446
-    </div>
+  <div class="nav">
+    <a href="Home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="admin.html">ADMIN</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+<h1>Administration Team</h1>
+  <div class="cards">
+    <div class="card" align="center"><img src="profile.jpg" ><h3>JOHN RYAN A</h3><p>FOUNDER</p></div>
+    <div class="card" align="center"><img src="sheru.jpeg" ><h3>SHERU BHAI</h3><p>CEO</p></div>
+    <div class="card" align="center"><img src="Sai.jpeg" ><h3>SAI PALLAVI</h3><p>Manager</p></div>
+    <div class="card" align="center"><img src="Yash.jpeg" ><h3>Yash </h3><p>Executive Chef</p></div>
+    <div class="card" align="center"><img src="CM.jpeg" ><h3>CM VIJAY</h3><p>Assistant Manager</p></div>
+  </div>
+<div class="footer">&copy; JOHN RYAN A 26008446</div>
 </body>
 </html>
+
+body 
+{
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover;  
+    color: rgb(0, 72, 255); 
+}
+.nav 
+{ 
+    background-color: rgb(192, 255, 194); 
+    border: 5px; 
+    width: 100%; 
+    padding: 10px; 
+    display: flex;
+    justify-content: flex-end; 
+    top: 0;
+}
+.nav a 
+{ 
+    color: darkblue; 
+    margin: 0 20px; 
+}
+.footer 
+{ 
+    background-color: rgb(80, 133, 255); 
+    color: black; 
+    width: 100%; 
+    text-align: center; 
+    padding: 3px; 
+    position: fixed; 
+    bottom: 0; 
+}
+h1 
+{ 
+    color: rgb(6, 230, 163); 
+    font-size: 80px; 
+    margin: 20px; 
+}
+h2 
+{ 
+    font-weight: normal; 
+    font-size: 35px; 
+    margin: 25px; 
+}
+p 
+{ 
+    text-align: center; 
+    font-size: 18px; 
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 60px;
+}
+.card {
+    background: rgb(43, 226, 153);
+    text-align: center;
+    font-size: 18px;
+    border-radius: 10px;
+    padding: 20px;
+    width: 150px;
+    border: 3px rgb(18, 188, 218);
+}
+.card img {
+    width: 150px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.pics 
+{ 
+    text-align: center; 
+}
+.pics img 
+{ 
+    width: 400px; 
+    height: 200px; 
+    margin: 20px; 
+}
 
 Contact.html
 
+
 <html>
 <head>
-    <title>KMS Hakkim - Contact</title>
+  <title>Contact</title>
+  <link rel="stylesheet" href="contact.css">
 </head>
-<style>
-    body {
-        margin: 0;
-        background-image: url("background.jpg");
-        background-size: cover;
-        background-repeat: no-repeat;
-        font-family: Georgia;
-        color: rgb(6, 86, 235);
-        }
-body {
-    margin: 0;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-
-}
-.navbar {
-    background-color: rgb(5, 239, 102);
-    text-align: right;
-    padding: 15px;
-        }
-.navbar a {
-    color: brown;
-    margin: 15px;
-        }
-h1 {
-    color: lightblue;
-    font-size: 55px;
-    margin-left: 30px;
-        }
-.contact {
-    margin-left: 70px;
-    margin-top: 30px;
-        }
-.contact h2 {
-    color: rgb(0, 26, 255);
-    font-size: 25px;
-        }
-.contact p {
-    color: rgb(11, 242, 200);
-    font-size: 18px;
-        }
-.footer
-    {
-        text-align: center;
-        background-color: rgb(7, 181, 239);
-        color: black;
-        padding: 10px;
-        font-size: 14px;
-        margin-top: auto;
-        width: 100%;
-        box-sizing: border-box;
-    }
-</style>
 <body>
-    <div class="navbar">
-        <a href="Home.html">HOME</a>
-        <a href="menu.html">MENU</a>
-        <a href="admin.html">ABOUT US</a>
-        <a href="contact.html">CONTACT</a>
-    </div>
-    <h1>CONTACT</h1>
-    <div class="contact">
-        <h2>Visit us at:</h2>
-        <p>
-            KMS Hakkim<br>
-            Anna Nagar,<br>
-            Pudukkottai,<br>
-            Tamil Nadu, India
-        </p>
-        <h2>Phone:</h2>
-        <p>+91 9127473747</p>
-        <h2>EMAIL ID:</h2>
-        <p>Kmshakkim@gmail.com</p>
-    </div>
-    <div class="footer">
-        &copy; JOHN RYAN A - 26008446
-    </div>
+  <div class="nav">
+    <a href="Home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="admin.html">ADMIN</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+  <h1>CONTACT</h1>
+  <div class="info">
+    <h2>Visit us at:</h2>
+    <p>KMS HAKKIM<br>Anna Nagar,Alangudi road,<br>Pudukkottai.</p>
+    <h2>Phone:</h2>
+    <p>+91 9282827456</p>
+    <h2>Email ID:</h2>
+    <p>kmshakkim@gmail.com</p>
+  </div>
+
+  <div class="footer">&copy; JOHN RYAN A 26008446</div>
 </body>
 </html>
+
+contact.css
+
+body 
+{
+    margin: 0;
+    background-image: url("background.jpg");
+    background-size: cover; 
+    background-attachment: fixed;  
+    color: rgb(132, 255, 0); 
+}
+.nav 
+{ 
+    background-color: rgb(234, 8, 8); 
+    border: 5px; 
+    width: 100%; 
+    padding: 10px; 
+    display: flex; 
+    justify-content: flex-end;
+    top: 0;
+}
+.nav a 
+{ 
+    color: rgb(8, 200, 177); 
+    margin: 0 20px; 
+}
+.footer 
+{ 
+    background-color: rgb(255, 80, 80); 
+    color: black; 
+    width: 100%; 
+    text-align: center; 
+    padding: 3px; 
+    position: fixed; 
+    bottom: 0; 
+}
+
+
+h1 
+{ 
+    color: rgb(11, 233, 218); 
+    font-size: 80px; 
+    margin: 20px; 
+}
+h2 
+{ 
+    font-weight: normal; 
+    font-size: 35px; 
+    margin: 25px; 
+}
+p 
+{ 
+    text-align: left; 
+    font-size: 30px; 
+}
+.pics 
+{ 
+    text-align: center; 
+}
+.pics img 
+{ 
+    width: 400px; 
+    height: 200px; 
+    margin: 20px; 
+}
 
 ```
 ## OUTPUT:
 
 ![alt text](home.png)
 ![alt text](menu.png)
-![alt text](admin.png)
-![alt text](contact.png)
+![alt text](Admin.png)
+![alt text](Contact.png)
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
