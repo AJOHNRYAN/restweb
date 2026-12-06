@@ -455,10 +455,9 @@ p
 ```
 ## OUTPUT:
 
-![alt text](home.png)
-![alt text](menu.png)
-![alt text](Admin.png)
-![alt text](Contact.png)
-
+![alt text](KMSHakkim/restweb/static/home.png)
+![alt text](KMSHakkim/restweb/static/menu.png)
+![alt text](KMSHakkim/restweb/static/Admin.png)
+![alt text](KMSHakkim/restweb/static/Contact.png)
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
